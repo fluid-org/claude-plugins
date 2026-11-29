@@ -10,10 +10,10 @@ description: Conventions for commits, GitHub issues, pull requests, the project 
 Commit messages, issue and pull request titles and bulleted lists are telegraphic, as defined in the
 technical-authoring skill. In addition:
 
-- In titles and task-list items, prefer a noun phrase naming the outcome over an imperative, unless the imperative is clearer
-  ("Syntax of types", not "Define the syntax of types"; but "Replace Maybe by Optional")
+- Avoid an imperative in a title or task-list item when a noun phrase naming the outcome is as clear ("Define the
+  syntax of types")
 - Avoid the repository name in a title
-- Commit message a subject line only, succinctly describing the change as an imperative or noun phrase; avoid a body
+- Avoid a body in a commit message
 - Names of workflows, jobs and steps in GitHub Actions likewise: a noun phrase for a workflow or job, the
   imperative for a step
 
@@ -72,13 +72,13 @@ technical-authoring skill. In addition:
   checked item moves to a `## Done/dropped` section before **See also**, by default nested under plain bullets that
   repeat its ancestors in the task list, with a dropped item struck through (`- [x] ~~item~~`); once no open
   item remains, the heading goes and the checked items stand as the task list
-- Do not hard-wrap paragraphs in issue bodies; omit the language tag on a code fence rather than guess it
+- Avoid hard-wrapping paragraphs in issue bodies; avoid guessing the language tag on a code fence
 - Keep issue bodies as simple as possible: paragraphs, the task list, tables where they serve and **See also**, with no other headings or structure, except `###` subheadings dividing a task list that covers several kinds of work, and `####` subheadings dividing a `###` section in the same way; meeting issues excepted
 - Keep issue bodies to a sentence or two of context and the task list; leave out how the problem was found and the course of the discussion behind it
 - Use existing labels; give a new label no description
 - Avoid over-dependence on specific repository states, e.g. mentioning branch names or pull request numbers or known interim states
 - Avoid mentioning pending work without its issue
-- Link an external resource inline where the body mentions it, rather than in a **See also** paragraph
+- Avoid linking an external resource in a **See also** paragraph
 - When an issue references other issues, end with a **See also** paragraph:
 
   ```
@@ -88,7 +88,7 @@ technical-authoring skill. In addition:
   - #50
   ```
 
-- In a bullet list, link another issue as bare `#N`, which GitHub renders with its title; within the text of a task item, link it with descriptive text (`[first three models](URL)`) instead, since the rendered title would interrupt the item
+- In a bullet list, link another issue as bare `#N`; avoid a bare `#N` within the text of a task item
 
 ## Escalation
 

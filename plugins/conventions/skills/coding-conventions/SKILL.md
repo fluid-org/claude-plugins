@@ -20,9 +20,9 @@ spec-implementor.
 
 - Comment or document only what the code cannot show: no process commentary, source-file names, history or plans,
   except for a transitional definition (below).
-- One line where possible, telegraphic as defined in the technical-authoring skill ("Collapse duplicate
-  rows", not "This collapses the duplicate rows"); bare imperative for operations ("Collapse", not
-  "Collapses"). Same in test fixtures.
+- Avoid a comment of more than one line when one line is enough, and a comment which is not telegraphic as
+  defined in the technical-authoring skill ("This collapses the duplicate rows"); avoid an inflected verb for
+  an operation ("Collapses"). Same in test fixtures.
 - Avoid a comment stating a bare fact about the domain in place of describing the commented definition ("A signature
   without type parameters is a type"); a fact may follow as the reason ("..., since ...").
 - Avoid a comment on a definition named after a construct of the specification or paper, and quoted
@@ -34,7 +34,7 @@ spec-implementor.
 - Avoid notation from the specification or paper in a comment (`C[τs]`, `Γ ⊢ e`).
 - A transitional definition (a bridge between an old and a new representation, say) states the
   anomaly and the change that removes it ("delete with the α-graph").
-- A comment sits on the definition it describes, not on a caller.
+- Avoid commenting a definition at one of its callers.
 
 ## Identifiers
 
@@ -74,7 +74,7 @@ Shared by the Agda and Isabelle skills.
 - Run every non-trivial check as a background Bash task with an explicit `timeout`; avoid two checkers
   over one build directory.
 - Pull requests as in the github skill; bump the parent repository's submodule pointer once one merges.
-  Refer to commits by their messages, not their hashes.
+  Avoid referring to commits by their hashes.
 
 ## Tests
 
@@ -86,9 +86,9 @@ Shared by the Agda and Isabelle skills.
 
 ## Reporting
 
-- Report the current state, not how it got there; leave out history, mistakes, failed attempts and
-  problems already resolved, such as a build or commit which failed and was then fixed, unless the user must act
-  on them.
+- Avoid reporting how the current state came about, such as history, mistakes, failed attempts and
+  problems already resolved, such as a build or commit which failed and was then fixed, unless action by the
+  user is needed.
 - Report a build or CI run only if it fails; do not mention a pending or passing one, or say that a failure
   will be reported.
 - Refer to programs, commands and scripts by the names the repository gives them (their entries in

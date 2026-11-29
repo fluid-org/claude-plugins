@@ -13,8 +13,8 @@ specification, notes or issue body, and whether prose or telegraphic.
 Check every sentence of a draft against these rules, including a sentence rewritten only for clarity.
 
 - Avoid negation before a noun ("needs no return", "is bound in neither branch").
-- Avoid object relative clauses ("the values no case matches", "the type that the expression synthesises",
-  "the values matched by no case") and possessive relatives ("a function whose cases overlap").
+- Avoid object relative clauses, in which the head noun is the object ("the values no case matches", "the
+  type that the expression synthesises"), and possessive relatives ("a function whose cases overlap").
 - Avoid a comma pivot from assertion to contrast ("It's yours, not a leftover").
 - Avoid an adjective phrase or absolute phrase after a comma ("the entries, empty for a type statement";
   "classes of the objects, each class with its field names").
@@ -32,8 +32,8 @@ Check every sentence of a draft against these rules, including a sentence rewrit
   behave as unrelated, which confirms that storage identity carries no meaning").
 - Avoid a pronoun when the subject of the main clause or a nearer noun could also be its antecedent, by
   fitting the grammar or being of the same sort ("rejects a program by exit status 3 if it is ill-formed").
-- Avoid a bare noun for a set already introduced ("no case" for "none of the cases"), and a definite
-  reference in a general claim ("the variable pattern matches any shape").
+- Avoid a bare noun for a set already introduced ("no case" after "the cases"), and a definite reference
+  in a general claim ("the variable pattern matches any shape").
 - Avoid a closing clause restating what the preceding text already says.
 - Avoid appending a related, but by itself insufficient, fact as though it were a reason; a reason is a fact
   from which a claim follows.
@@ -46,8 +46,7 @@ Check every sentence of a draft against these rules, including a sentence rewrit
   could be stored once, and they must still behave as unrelated").
 - Avoid chains of possessives or of-phrases ("the typing specification's algorithm for calls").
 - Avoid free relatives ("what it matches").
-- Avoid a symbol unbound by the sentence or by the judgement form just before it (an unbound τ for the return
-  type).
+- Avoid a symbol unbound by the sentence or the immediately preceding judgement form (an unbound τ).
 - Avoid opening a subclause with a bare abstract noun ("...: agreement, except where...").
 - Avoid nested colons or semicolons.
 - Avoid "and" joining two independent clauses, whether on one subject (what a thing is and how it is used)
@@ -70,22 +69,23 @@ Check every sentence of a draft against these rules, including a sentence rewrit
 - Avoid a stand-in for the referent ("the algebra", "the structure").
 - Avoid "own" after a possessive, whether a possessive determiner or a genitive ("the node's own positions",
   "its own block", "a commit of its own", "on its own").
-- Avoid coined or non-standard terms ("shift" for translation), and standard terms in a non-standard sense
+- Avoid coined or non-standard terms ("shift"), and standard terms in a non-standard sense
   ("derived instance" for an instance obtained from a constraint), in the text or in conversation.
 - Avoid "meet" or "join" as a verb.
 - Avoid subordinating "though"; "even though" and adverbial "though" are fine.
 - Avoid telling the reader what they "should use".
-- Avoid full forms in code comments, test fixtures, READMEs and other documentation ("do not" for "don't"),
+- Avoid full forms in code comments, test fixtures, READMEs and other documentation ("do not"),
   and contractions in papers and specifications.
 
 ## Terminology and notation
 
 - Avoid relying on a term before its concept is introduced, and italics after the first definition.
-- Avoid an unqualified noun used for more than one kind of thing ("entry" for a context entry or a class entry).
-- Avoid shortening a compound term to its head noun ("table" for "hash table").
+- Avoid an unqualified noun used for more than one kind of thing ("entry" in a text with context
+  entries and class entries).
+- Avoid shortening a compound term to its head noun ("table" after "hash table").
 - Avoid changing variable sort within a section.
-- Avoid a primed metavariable while one of the sort is unused (τ and τ′ for σ and τ); a prime marks a third of the
-  sort, or the same thing at a later stage.
+- Avoid a primed metavariable while one of the sort is unused (τ′ while σ is unused), except for the same thing at a
+  later stage.
 - Avoid a second notation for an object already given one in an earlier section.
 - Avoid introducing a structure with significant components without its tuple form.
 - Avoid introducing a symbol for a single quantification.
@@ -131,21 +131,20 @@ ambiguous or hard to read.
   alike: `\added`, `\deleted` and `\replaced{new}{old}` inline, the capitalised variants for a margin change
   bar, and `AddedBlock` and `DeletedBlock` for whole paragraphs or display material. Rewrite a section body
   as a `DeletedBlock` of the old text followed by an `AddedBlock` of the new.
-- Mark up at the grain of the change: a changed phrase within a sentence, a rewritten sentence, a new
-  sentence. Keep unchanged text outside the markup; do not replace several sentences as one run when only
-  some of them change.
-- End the old text inside `\replaced` with a space, so that the deleted and added runs do not abut.
+- Avoid markup coarser than the change, such as one run replacing several sentences when only some of them
+  change.
+- Avoid abutting deleted and added runs in `\replaced`.
 - Markup is accepted later, in a commit titled "Change markup accepted"; the final build mode renders the
   clean version.
-- Align the side conditions of a definition alike, all in the condition column or all on a separate
-  line, with none left overfull. A bare "otherwise" follows its equation after a `\quad`, in parentheses.
+- Avoid mixed placement of side conditions within a definition (some in the condition column, some on a
+  separate line), and an overfull side condition. Avoid a bare "otherwise" without parentheses and a
+  preceding `\quad`.
 
 ## References in conversation
 
 - Refer to a figure, lemma, definition or section by name and by its number in the current PDF, taken
   from the `.aux` of a draft build.
-- Refer to prose by its place in the PDF (section, page and opening words), not by its position in the
-  LaTeX source or by a macro.
+- Avoid referring to prose by its position in the LaTeX source or by a macro.
 - Avoid a quote block around a draft message for the user to send (Slack, email).
 - When the user is reviewing a document and objects to a passage, avoid diagnosing the passage or explaining
   its intended flow.
