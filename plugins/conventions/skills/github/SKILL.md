@@ -72,9 +72,9 @@ technical-authoring skill. In addition:
   checked item moves to a `## Done/dropped` section before **See also**, by default nested under plain bullets that
   repeat its ancestors in the task list, with a dropped item struck through (`- [x] ~~item~~`); once no open
   item remains, the heading goes and the checked items stand as the task list
-- Do not hard-wrap paragraphs in a body; omit the language tag on a code fence rather than guess it
-- Keep a body as simple as possible: paragraphs, the task list, tables where they serve and **See also**, with no other headings or structure, except `###` subheadings dividing a task list that covers several kinds of work, and `####` subheadings dividing a `###` section in the same way; meeting issues excepted
-- Keep a body minimal: a line or two of context and the task items, each naming the code or text it concerns; no account of how the problem was found or of the course of the discussion behind it
+- Do not hard-wrap paragraphs in issue bodies; omit the language tag on a code fence rather than guess it
+- Keep issue bodies as simple as possible: paragraphs, the task list, tables where they serve and **See also**, with no other headings or structure, except `###` subheadings dividing a task list that covers several kinds of work, and `####` subheadings dividing a `###` section in the same way; meeting issues excepted
+- Keep issue bodies to a sentence or two of context and the task list; leave out how the problem was found and the course of the discussion behind it
 - Use existing labels; give a new label no description
 - Avoid over-dependence on specific repository states, e.g. mentioning branch names or pull request numbers or known interim states
 - Avoid mentioning pending work without its issue
