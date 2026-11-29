@@ -73,8 +73,9 @@ technical-authoring skill. In addition:
   repeat its ancestors in the task list, with a dropped item struck through (`- [x] ~~item~~`); once no open
   item remains, the heading goes and the checked items stand as the task list
 - Avoid hard-wrapping paragraphs in issue bodies; avoid guessing the language tag on a code fence
-- Keep issue bodies as simple as possible: paragraphs, the task list, tables where they serve and **See also**, with no other headings or structure, except `###` subheadings dividing a task list that covers several kinds of work, and `####` subheadings dividing a `###` section in the same way; meeting issues excepted
-- Keep issue bodies to a sentence or two of context and the task list; leave out how the problem was found and the course of the discussion behind it
+- Avoid headings in issue bodies other than **See also**, `## Done/dropped` and subheadings dividing a task list
+- Avoid task lists in new issues, unless requested
+- Avoid issue bodies longer than a sentence or two, and accounts of how the problem was found or the discussion behind it
 - Use existing labels; give a new label no description
 - Avoid over-dependence on specific repository states, e.g. mentioning branch names or pull request numbers or known interim states
 - Avoid mentioning pending work without its issue
