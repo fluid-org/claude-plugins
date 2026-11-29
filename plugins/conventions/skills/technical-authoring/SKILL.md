@@ -12,9 +12,11 @@ specification, notes or issue body, and whether prose or telegraphic.
 
 Check every sentence of a draft against these rules, including a sentence rewritten only for clarity.
 
-- Avoid negation before a noun ("needs no return", "is bound in neither branch").
-- Avoid object relative clauses, in which the head noun is the object ("the values no case matches", "the
-  type that the expression synthesises"), and possessive relatives ("a function whose cases overlap").
+- Avoid negation before a noun ("needs no return", "is bound in neither branch", "the values matched by no
+  case").
+- Avoid a relative clause with a subject other than the noun described by the clause ("the type that the
+  expression synthesises", "the values no case matches").
+- Avoid "whose" ("a function whose cases overlap").
 - Avoid a comma pivot from assertion to contrast ("It's yours, not a leftover").
 - Avoid an adjective phrase or absolute phrase after a comma ("the entries, empty for a type statement";
   "classes of the objects, each class with its field names").
