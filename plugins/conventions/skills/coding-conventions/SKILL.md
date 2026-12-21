@@ -35,6 +35,7 @@ spec-implementor.
 - A transitional definition (a bridge between an old and a new representation, say) states the
   anomaly and the change that removes it ("delete with the α-graph").
 - Avoid commenting a definition at one of its callers.
+- Avoid a comment starting directly after the marker (`--text`).
 
 ## Identifiers
 
