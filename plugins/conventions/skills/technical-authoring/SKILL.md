@@ -95,7 +95,7 @@ Check every sentence of a draft against these rules, including a sentence rewrit
 
 ## Telegraphic text
 
-Telegraphic text omits articles and a final full stop. Each item makes one main point and uses framing
+Telegraphic text omits articles. Each item makes one main point and uses framing
 only when needed to make the point clear ("Rebinds variable"). A parenthesis or a clause after a
 semicolon may clarify or qualify the main point. Avoid streamlining to the point where the text becomes
 ambiguous or hard to read.
@@ -106,6 +106,9 @@ ambiguous or hard to read.
 - A gloss in apposition keeps one leading article and no other: "head, a literal, class or list of length n".
 - Avoid a possessive implied by the context ("publish milestone and its release notes").
 - Avoid a figure caption of more than one line where a single line is possible.
+- Avoid a final full stop on a list entry, code comment or commit message of one sentence. In a list with an
+  entry of more than one sentence, the other entries may also end in a full stop.
+- Avoid a heading or caption of more than one sentence.
 
 ## Comments and checklists
 
