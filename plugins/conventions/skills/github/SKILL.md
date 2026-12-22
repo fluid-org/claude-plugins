@@ -74,7 +74,7 @@ technical-authoring skill. In addition:
   item remains, the heading goes and the checked items stand as the task list
 - Avoid hard-wrapping paragraphs in issue bodies; avoid guessing the language tag on a code fence
 - Avoid headings in issue bodies other than **See also**, `## Done/dropped` and subheadings dividing a task list
-- Avoid task lists in new issues, unless requested
+- Avoid a task list that was not asked for; avoid creating an issue with a task list already in its body (`gh issue create --body '- [ ] …'`), even when a task list was asked for
 - Avoid issue bodies longer than a sentence or two, and accounts of how the problem was found or the discussion behind it
 - Use existing labels; give a new label no description
 - Avoid over-dependence on specific repository states, e.g. mentioning branch names or pull request numbers or known interim states
